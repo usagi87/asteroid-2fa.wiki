@@ -1,6 +1,8 @@
 Welcome to the asteroid-2fa wiki!
 
 ## Usage
-[[https://github.com/usagi87/asteroid-2fa/tree/main/images/vault_password.jpg|Vault password]]
+![Vault password](https://github.com/usagi87/asteroid-2fa/blob/main/images/vault_password.jpg)
 
 If database encrypted give password to decrypt but if database stored as plaintext password not needed.
+
+![List of issuer](https://github.com/usagi87/asteroid-2fa/blob/main/images/list_issuers.jpg)![Toke code](https://github.com/usagi87/asteroid-2fa/blob/main/images/token.jpg)
