@@ -5,7 +5,7 @@ Welcome to the asteroid-2fa wiki!
 
 If vault encrypted give password to decrypt but if vault stored as plaintext password not needed.
 
-![List of issuer](https://github.com/usagi87/asteroid-2fa/blob/main/images/list_issuers.jpg)![Toke code](https://github.com/usagi87/asteroid-2fa/blob/main/images/token.jpg)
+![List of issuer](https://github.com/usagi87/asteroid-2fa/blob/convert-to-cmake/images/menu.jpg)![Toke code](https://github.com/usagi87/asteroid-2fa/blob/main/images/token.jpg)
 
 Issuer can be select by scrolling. Clicking right icon generates totp token for given issuer.
 
