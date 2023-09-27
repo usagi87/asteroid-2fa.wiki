@@ -24,3 +24,7 @@ Remove select entry from vault.
 ![Edit menu](https://github.com/usagi87/asteroid-2fa/blob/main/images/menu.jpg)![Save changes](https://github.com/usagi87/asteroid-2fa/blob/main/images/menu_save.jpg)
 
 To save changes. Empty password saves the vault in plaintext and to encrypt give password. 
+
+![Edit menu](https://github.com/usagi87/asteroid-2fa/blob/main/images/menu.jpg)![Save changes](https://github.com/usagi87/asteroid-2fa/blob/main/images/menu_export.jpg)
+
+Export database as qr code.
